@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김효진 — 미디어 퍼포먼스 연출가 · 안무가</title>
+
+<!-- SEO & SNS 공유용 메타태그 -->
+<meta name="description" content="미디어 퍼포먼스 연출가 · 안무가 김효진(金孝珍). 전통과 현대를 아우르는 미디어 아트, 미디어 파사드, 무용 작품 포트폴리오. YMAP 대표.">
+<meta name="author" content="Kim, Hyo Jin">
+
+<!-- Open Graph (Facebook, KakaoTalk, LinkedIn 등) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="김효진 — 미디어 퍼포먼스 연출가 · 안무가">
+<meta property="og:description" content="전통과 현대를 아우르는 미디어 퍼포먼스. 덕수궁·경복궁 미디어 파사드, 에든버러 페스티벌 초청, 여민락 시리즈 등 주요 작품 포트폴리오.">
+<meta property="og:image" content="https://i0.wp.com/ymap.kr/wp-content/uploads/2025/02/hyojin.jpg?resize=524%2C597&ssl=1">
+<meta property="og:image:width" content="524">
+<meta property="og:image:height" content="597">
+<meta property="og:locale" content="ko_KR">
+<!-- ⚠️ 배포 후 아래 URL을 실제 GitHub Pages 주소로 변경하세요 -->
+<meta property="og:url" content="https://YOUR_USERNAME.github.io/kim-hyojin-portfolio/">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="김효진 — 미디어 퍼포먼스 연출가 · 안무가">
+<meta name="twitter:description" content="전통과 현대를 아우르는 미디어 퍼포먼스. 미디어 파사드, 미디어 아트, 무용 작품 포트폴리오.">
+<meta name="twitter:image" content="https://i0.wp.com/ymap.kr/wp-content/uploads/2025/02/hyojin.jpg?resize=524%2C597&ssl=1">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200;300;400;500;600;700;900&family=Outfit:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#2A2A2D;border-radius:3px}
+body{min-height:100vh;background:#08080A;color:#E0DCD6;font-family:'Noto Serif KR',Georgia,serif;overflow-x:hidden}
+
+.ambient{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse 70% 50% at 70% 10%,rgba(212,168,83,0.04) 0%,transparent 60%),radial-gradient(ellipse 50% 50% at 10% 90%,rgba(69,123,157,0.04) 0%,transparent 60%)}
+.container{position:relative;z-index:2;max-width:880px;margin:0 auto;padding:0 20px}
+
+/* Animations */
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes breathe{0%,100%{box-shadow:0 0 30px rgba(212,168,83,0.08)}50%{box-shadow:0 0 60px rgba(212,168,83,0.15)}}
+
+/* Hero */
+.hero{padding-top:50px;padding-bottom:40px;opacity:0;transform:translateY(20px);transition:all 1s cubic-bezier(0.16,1,0.3,1)}
+.hero.visible{opacity:1;transform:translateY(0)}
+.hero-inner{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.hero-photo{position:relative;width:110px;height:130px;border-radius:14px;overflow:hidden;flex-shrink:0;animation:breathe 4s ease infinite}
+.hero-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(30%) contrast(1.1)}
+.hero-photo .overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(8,8,10,0.7) 100%)}
+.hero-content{flex:1;min-width:240px}
+.hero-tag{font-family:'Outfit',sans-serif;font-size:10px;letter-spacing:0.35em;color:#D4A853;text-transform:uppercase;font-weight:500;margin-bottom:8px}
+.hero h1{font-size:clamp(32px,5vw,44px);font-weight:900;color:#F2EDE7;line-height:1.15;letter-spacing:-0.02em}
+.hero h1 .cn{font-size:clamp(14px,2vw,17px);font-weight:300;color:#777;margin-left:12px;letter-spacing:0}
+.hero-title-sub{font-family:'Outfit',sans-serif;font-size:13px;color:#888;margin-top:6px;font-weight:300;letter-spacing:0.02em}
+.hero-bio{font-size:14px;line-height:1.8;color:#999;margin-top:14px;font-weight:300;max-width:560px}
+
+/* Nav */
+nav{display:flex;gap:0;border-bottom:1px solid #1A1A1D;margin-bottom:36px;overflow-x:auto;opacity:0;animation:fadeIn 0.8s ease 0.3s both}
+.nav-btn{background:none;border:none;color:#666;font-family:'Outfit',sans-serif;font-size:12px;letter-spacing:0.1em;padding:10px 16px;cursor:pointer;transition:all 0.3s;border-bottom:2px solid transparent;text-transform:uppercase;font-weight:400;white-space:nowrap}
+.nav-btn:hover{color:#BBB}
+.nav-btn.active{color:#D4A853;border-bottom-color:#D4A853;font-weight:600}
+
+/* Section Title */
+.sec-title{margin-bottom:22px}
+.sec-title .sub{font-family:'Outfit',sans-serif;font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:#D4A853;font-weight:500;margin-bottom:6px}
+.sec-title h2{font-size:clamp(22px,4vw,30px);font-weight:800;color:#F2EDE7;line-height:1.2;letter-spacing:-0.01em}
+
+/* Cards */
+.card{background:rgba(255,255,255,0.02);border:1px solid #1A1A1D;border-radius:14px;padding:20px 22px;transition:all 0.35s cubic-bezier(0.16,1,0.3,1);cursor:pointer;position:relative;overflow:hidden}
+.card:hover{border-color:#333;transform:translateY(-2px);background:rgba(255,255,255,0.035)}
+.card.featured{border-color:rgba(212,168,83,0.19)}
+.card.featured:hover{border-color:rgba(212,168,83,0.37)}
+.card-icon{font-size:28px;margin-bottom:10px}
+.card-title{font-size:15px;font-weight:600;color:#F0ECE6;margin-bottom:6px}
+.card-desc{font-family:'Outfit',sans-serif;font-size:13px;color:#888;line-height:1.7;font-weight:300}
+
+.tag{font-family:'Outfit',sans-serif;font-size:10px;padding:3px 10px;border-radius:100px;font-weight:500;letter-spacing:0.04em;display:inline-block}
+.featured-badge{position:absolute;top:0;right:20px;background:#D4A853;color:#08080A;font-family:'Outfit',sans-serif;font-size:9px;font-weight:700;padding:2px 8px;border-radius:0 0 6px 6px;letter-spacing:0.1em}
+
+/* Stat boxes */
+.stat-grid{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:36px}
+.stat-box{flex:1 1 140px;background:rgba(255,255,255,0.015);border:1px solid #1A1A1D;border-radius:12px;padding:18px 20px;transition:all 0.3s}
+.stat-box:hover{border-color:#D4A853;background:rgba(212,168,83,0.04)}
+.stat-num{font-family:'Outfit',sans-serif;font-size:30px;font-weight:700;color:#D4A853;line-height:1}
+.stat-label{font-family:'Outfit',sans-serif;font-size:12px;color:#AAA;font-weight:500;margin-top:4px}
+.stat-sub{font-family:'Outfit',sans-serif;font-size:11px;color:#555;margin-top:2px}
+
+/* Timeline */
+.tl-wrap{position:relative;padding-left:30px}
+.tl-line{position:absolute;left:4px;top:6px;bottom:6px;width:2px;background:linear-gradient(to bottom,#D4A853,#1A1A1D 30%,#1A1A1D 70%,transparent)}
+.tl-item{display:flex;align-items:flex-start;gap:18px;padding:14px 0;position:relative}
+.tl-dot{width:10px;height:10px;border-radius:50%;border:2px solid #D4A853;background:#08080A;position:absolute;left:-26px;top:18px;transition:all 0.3s;flex-shrink:0}
+.tl-item:hover .tl-dot{background:#D4A853}
+.tl-year{font-family:'Outfit',sans-serif;font-size:13px;font-weight:600;color:#D4A853;letter-spacing:0.03em}
+.tl-text{font-size:14px;color:#BBB;font-weight:300;margin-top:3px;line-height:1.6}
+
+/* Media rows */
+.media-row{padding:14px 0;border-bottom:1px solid #151517;transition:all 0.3s}
+.media-row:hover{padding-left:8px;border-bottom-color:rgba(212,168,83,0.19)}
+.media-year{font-family:'Outfit',sans-serif;font-size:12px;font-weight:600;color:#D4A853;flex-shrink:0}
+.media-title{font-size:14px;color:#CCC;font-weight:400;line-height:1.5}
+.media-src{font-family:'Outfit',sans-serif;font-size:11px;color:#555;margin-top:3px}
+
+/* Sections */
+.section{padding-bottom:80px;display:none}
+.section.active{display:block;animation:fadeUp 0.6s cubic-bezier(0.16,1,0.3,1) both}
+
+/* Anim items */
+.anim-item{opacity:0;transform:translateY(20px);transition:opacity 0.5s ease,transform 0.5s ease}
+.anim-item.visible{opacity:1;transform:translateY(0)}
+
+/* Grid layouts */
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-bottom:36px}
+.grid-hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.hl-card{display:flex;align-items:center;gap:16px;cursor:default}
+.hl-icon{font-size:32px;flex-shrink:0}
+.hl-label{font-size:14px;font-weight:600;color:#F0ECE6;line-height:1.4}
+.hl-sub{font-family:'Outfit',sans-serif;font-size:12px;color:#888;font-weight:300;margin-top:2px}
+
+.global-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #151517}
+.global-flag{font-size:24px}
+.global-city{font-family:'Outfit',sans-serif;font-size:14px;font-weight:600;color:#E0DCD6}
+.global-event{font-family:'Outfit',sans-serif;font-size:12px;color:#777;margin-left:10px;font-weight:300}
+.global-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-left:auto}
+
+/* Works */
+.works-cat{margin-bottom:40px}
+.works-cat-header{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.works-cat-dot{width:10px;height:10px;border-radius:50%}
+.works-cat-name{font-family:'Outfit',sans-serif;font-size:14px;font-weight:600;color:#E0DCD6;letter-spacing:0.04em}
+.works-cat-count{font-family:'Outfit',sans-serif;font-size:11px;color:#555}
+.works-list{display:flex;flex-direction:column;gap:10px}
+.work-meta{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.work-year{font-family:'Outfit',sans-serif;font-size:12px;font-weight:600}
+.work-name{font-size:16px;font-weight:700;color:#F0ECE6}
+.work-dur{font-family:'Outfit',sans-serif;font-size:11px;color:#555}
+.work-venue{font-family:'Outfit',sans-serif;font-size:12px;color:#777;margin-top:4px;font-weight:300}
+.work-detail{max-height:0;opacity:0;overflow:hidden;transition:max-height 0.4s ease,opacity 0.3s ease,margin-top 0.3s ease,padding-top 0.3s ease}
+.work-detail.show{max-height:200px;opacity:1;margin-top:12px;padding-top:12px}
+.work-detail p{font-family:'Outfit',sans-serif;font-size:13px;color:#999;line-height:1.7;font-weight:300}
+
+/* Period */
+.period{font-size:14px;color:#999;line-height:2;font-weight:300}
+.period-year{color:#D4A853;font-weight:500}
+
+/* Footer */
+footer{text-align:center;padding:30px 0 50px;border-top:1px solid #151517}
+.footer-main{font-family:'Outfit',sans-serif;font-size:11px;color:#444;letter-spacing:0.15em;text-transform:uppercase}
+.footer-sub{font-family:'Outfit',sans-serif;font-size:10px;color:#333;margin-top:6px}
+</style>
+</head>
+<body>
+
+<div class="ambient"></div>
+
+<div class="container">
+
+  <!-- Hero -->
+  <div class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-photo">
+        <img src="https://i0.wp.com/ymap.kr/wp-content/uploads/2025/02/hyojin.jpg?resize=524%2C597&ssl=1" alt="김효진">
+        <div class="overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-tag">Media Performance Director · Choreographer</div>
+        <h1>김효진<span class="cn">金孝珍</span></h1>
+        <div class="hero-title-sub">미디어 퍼포먼스 연출가 · 안무가 — YMAP 대표</div>
+        <p class="hero-bio">미디어 퍼포먼스를 통해 전통과 현대를 아우르는 독특한 예술적 경험을 창조하는 무용가이자 미디어 아트 연출가. 문화적 유산을 새롭게 해석하고, 건축적 공간과 디지털 예술을 결합하여 새로운 공연과 전시의 가능성을 탐구해왔다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <nav id="nav">
+    <button class="nav-btn active" data-section="intro">소개</button>
+    <button class="nav-btn" data-section="highlights">하이라이트</button>
+    <button class="nav-btn" data-section="works">작품</button>
+    <button class="nav-btn" data-section="chronology">연대기</button>
+    <button class="nav-btn" data-section="press">언론</button>
+  </nav>
+
+  <!-- ===== 소개 ===== -->
+  <div class="section active" id="sec-intro">
+    <div class="sec-title"><div class="sub">Artistic Vision</div><h2>예술 세계</h2></div>
+    <div class="grid-2" id="vision-grid"></div>
+
+    <div class="sec-title"><div class="sub">Career Overview</div><h2>경력 요약</h2></div>
+    <div class="stat-grid" id="stat-grid"></div>
+
+    <div class="sec-title"><div class="sub">Active Periods</div><h2>활동 기간</h2></div>
+    <div class="period">
+      <span class="period-year">1993–1997</span> 한국창작무용단체 창무회<br>
+      <span class="period-year">1997–1999</span> 동인단체 미지예<br>
+      <span class="period-year">2000–현재</span> 자유 무용가/예술가, YMAP 대표
+    </div>
+  </div>
+
+  <!-- ===== 하이라이트 ===== -->
+  <div class="section" id="sec-highlights">
+    <div class="sec-title"><div class="sub">Key Milestones</div><h2>주요 하이라이트</h2></div>
+    <div class="grid-hl" id="hl-grid"></div>
+
+    <div style="margin-top:40px">
+      <div class="sec-title"><div class="sub">International Presence</div><h2>글로벌 무대</h2></div>
+      <div id="global-list"></div>
+    </div>
+  </div>
+
+  <!-- ===== 작품 ===== -->
+  <div class="section" id="sec-works"></div>
+
+  <!-- ===== 연대기 ===== -->
+  <div class="section" id="sec-chronology">
+    <div class="sec-title"><div class="sub">Chronology</div><h2>활동 연대기</h2></div>
+    <div class="tl-wrap" id="tl-wrap">
+      <div class="tl-line"></div>
+    </div>
+  </div>
+
+  <!-- ===== 언론 ===== -->
+  <div class="section" id="sec-press">
+    <div class="sec-title"><div class="sub">Press Coverage</div><h2>주요 언론 보도</h2></div>
+    <div style="font-family:'Outfit',sans-serif;font-size:12px;color:#666;margin-bottom:20px">
+      국내: 조선일보, 중앙일보, 한겨레, 동아일보 등 다수 &nbsp;|&nbsp; 해외: The Times, LA Weekly, Art in America 등
+    </div>
+    <div id="press-list"></div>
+  </div>
+
+  <footer>
+    <div class="footer-main">YMAP — hi@ymap.kr</div>
+    <div class="footer-sub">Crossing boundaries between technology and art</div>
+  </footer>
+</div>
+
+<script>
+// ─── DATA ───
+const HIGHLIGHTS = [
+  {icon:"🌍",label:"에든버러 인터내셔널 페스티벌",sub:"공식 초청 (2013)"},
+  {icon:"🏛️",label:"LA 월트 디즈니 콘서트홀 REDCAT",sub:"초청 공연 (2014)"},
+  {icon:"🎓",label:"미국 CalArts",sub:"초청 아티스트 (2014)"},
+  {icon:"🏆",label:"제21회 무용예술상",sub:"연기상 수상 (2014)"},
+  {icon:"⭐",label:"한국 춤비평가상",sub:"베스트 작품상 (2012)"},
+  {icon:"🏛️",label:"국립현대미술관 서울관",sub:"초청 공연 (2015)"},
+];
+
+const GLOBAL = [
+  {flag:"🇬🇧",city:"에든버러",event:"EIF 공식 초청 (2013)",color:"#E07A5F"},
+  {flag:"🇬🇧",city:"킹스톤",event:"로즈 시어터 초청 (2015)",color:"#E07A5F"},
+  {flag:"🇺🇸",city:"로스앤젤레스",event:"CalArts & REDCAT (2014)",color:"#457B9D"},
+  {flag:"🇯🇵",city:"후쿠오카",event:"아트 트리엔날레 초청 (1999)",color:"#D4A853"},
+];
+
+const catColors = {"미디어 퍼포먼스":"#E07A5F","미디어 파사드":"#D4A853","미디어 아트":"#457B9D","무용":"#8B6F8E"};
+
+const WORKS = [
+  {cat:"미디어 퍼포먼스",items:[
+    {title:"증폭",year:2024,venue:"연세대 백주년기념관",role:"감독",dur:"10분"},
+    {title:"낯섦",year:2021,venue:"고양아람누리 아람극장",role:"연출",dur:"30분",featured:true,desc:"스크린 멀티디스플레이, 멀티채널 비디오, 프로젝션 매핑, 몰입형 음향시스템"},
+    {title:"윤동주의 시",year:2016,venue:"연세대학교 대강당",role:"연출",dur:"40분"},
+    {title:"마담 프리덤",year:2013,venue:"King's Theatre, Edinburgh",role:"연출·안무",dur:"60분",featured:true},
+    {title:"이상한 나라의 앨리스",year:2011,venue:"아르코예술극장 대극장",role:"연출·안무",dur:"60분",featured:true},
+    {title:"봄의 제전",year:2009,venue:"예술의전당 자유소극장",role:"연출·안무",dur:"70분"},
+  ]},
+  {cat:"미디어 파사드",items:[
+    {title:"진주, 빛이 되다",year:2018,venue:"진주성",role:"연출·제작",dur:"10분",featured:true},
+    {title:"석조전, 낭만을 상상하다",year:2016,venue:"덕수궁",role:"연출·제작",dur:"16분",featured:true},
+    {title:"흥례문, 빛을 발하다",year:2016,venue:"경복궁",role:"연출·제작",dur:"10분"},
+    {title:"시간의 빛",year:2015,venue:"덕수궁 석조전",role:"연출",dur:"12분"},
+  ]},
+  {cat:"미디어 아트",items:[
+    {title:"여민락-2021",year:2021,venue:"세종특별자치시",role:"전시",desc:"싱글채널 비디오, 프로젝션, 사운드설치"},
+    {title:"여민락-2020",year:2020,venue:"예술의 전당 'ㄱ의 순간'",role:"전시",desc:"TV모니터 멀티디스플레이, 8K영상, 650×350cm",featured:true},
+    {title:"여민락-2018p",year:2018,venue:"대통령기록관 '황종'",role:"전시·퍼포먼스",desc:"LED디스플레이, 싱글채널 비디오"},
+    {title:"미디어 태평무",year:2009,venue:"광화문 광장",role:"연출·안무",desc:"디지털 장승, 멀티채널 연동비디오"},
+  ]},
+  {cat:"무용",items:[
+    {title:"댄싱 러브",year:2014,venue:"CalArts, LA",role:"연출·안무·춤",dur:"60분"},
+    {title:"처용의 춤",year:2012,venue:"아르코예술극장",role:"안무·춤",dur:"20분"},
+    {title:"춤을 추며 산을 오르다",year:2005,venue:"예술의전당",role:"연출·안무·춤",dur:"70분"},
+    {title:"원무",year:2000,venue:"문예회관대극장",role:"연출·안무·춤",dur:"40분"},
+    {title:"여행",year:1995,venue:"포스트극장",role:"연출·안무·춤",dur:"60분"},
+  ]},
+];
+
+const TIMELINE = [
+  {year:"1995-1997",text:"창무회 활동, 독립 무용 〈여행〉 초연"},
+  {year:"1999",text:"일본 후쿠오카 아트 트리엔날레 초청"},
+  {year:"2000",text:"덕수궁 영상 퍼포먼스, 국립현대미술관 초대"},
+  {year:"2005",text:"서울 국제 공연예술제 참가"},
+  {year:"2009",text:"〈봄의 제전〉 초연, 광화문 디지털 장승 전시"},
+  {year:"2011",text:"〈이상한 나라의 앨리스〉 초연"},
+  {year:"2013",text:"에든버러 인터내셔널 페스티벌 공식 초청"},
+  {year:"2014",text:"CalArts 초청, REDCAT 공연, 무용예술상 수상"},
+  {year:"2016",text:"덕수궁·경복궁 미디어 파사드 연출"},
+  {year:"2018",text:"진주 미디어 파사드, 국립중앙박물관 영상 제작"},
+  {year:"2020",text:"예술의 전당 'ㄱ의 순간' 〈여민락-2020〉 전시"},
+  {year:"2021",text:"미디어 퍼포먼스 〈낯섦〉 전시"},
+  {year:"2024",text:"〈증폭〉 감독, 연세대 백주년기념관"},
+];
+
+const MEDIA = [
+  {title:"오페라극장을 전시장으로… 첨단 미디어아트",src:"중앙일보",year:2021},
+  {title:"미디어아트 퍼포먼스 〈낯섦〉 첫 선",src:"고양문화재단",year:2021},
+  {title:"'미디어 파사드' 연출가 김효진 — 문화재 랜드마크 만들고 싶어",src:"조선일보",year:2016},
+  {title:"영화+태평소+춤… LA 관객 홀린 한국 '자유부인'",src:"중앙일보",year:2014},
+  {title:"영국 간 자유부인, 세계를 홀렸네요",src:"조선일보",year:2013},
+  {title:"英 에든버러축제 초대받은 예술가 부부",src:"조선일보",year:2013},
+  {title:"춤과 스크린이 만났을 때",src:"조선일보",year:2009},
+  {title:"아날로그 몸과 디지털 영상 함께 춤추다",src:"한겨레",year:2008},
+];
+
+// ─── RENDER ───
+let expandedWork = null;
+
+function animateItems(container, delay=60) {
+  const items = container.querySelectorAll('.anim-item');
+  items.forEach((el, i) => {
+    setTimeout(() => el.classList.add('visible'), i * delay);
+  });
+}
+
+function renderIntro() {
+  const visions = [
+    {icon:"📺",title:"미디어 퍼포먼스",desc:"무용, 영상, 사운드를 결합한 복합 미디어 공연 연출. 아날로그 몸과 디지털 영상의 조화."},
+    {icon:"🏛️",title:"미디어 파사드",desc:"덕수궁, 경복궁, 진주성 등 문화재 공간을 활용한 대형 프로젝션 매핑 연출."},
+    {icon:"🎨",title:"미디어 아트",desc:"여민락 시리즈 등 한국 전통음악을 8K 영상과 멀티채널 사운드로 재해석."},
+    {icon:"💃",title:"무용 · 안무",desc:"1995년 독립 무용 시작. 한국 전통과 현대를 잇는 고유한 움직임 언어 구축."},
+  ];
+  document.getElementById('vision-grid').innerHTML = visions.map((v,i) => `
+    <div class="card anim-item" style="cursor:default;transition-delay:${i*0.08}s">
+      <div class="card-icon">${v.icon}</div>
+      <div class="card-title">${v.title}</div>
+      <div class="card-desc">${v.desc}</div>
+    </div>
+  `).join('');
+
+  const stats = [
+    {num:"30+",label:"년 경력",sub:"1995 ~ 현재"},
+    {num:"20+",label:"주요 작품",sub:"공연·전시·파사드"},
+    {num:"5+",label:"해외 초청",sub:"영국·미국·일본"},
+    {num:"3+",label:"수상 이력",sub:"무용예술상 외"},
+  ];
+  document.getElementById('stat-grid').innerHTML = stats.map((s,i) => `
+    <div class="stat-box anim-item" style="transition-delay:${(i+4)*0.08}s">
+      <div class="stat-num">${s.num}</div>
+      <div class="stat-label">${s.label}</div>
+      <div class="stat-sub">${s.sub}</div>
+    </div>
+  `).join('');
+}
+
+function renderHighlights() {
+  document.getElementById('hl-grid').innerHTML = HIGHLIGHTS.map((h,i) => `
+    <div class="card hl-card anim-item" style="transition-delay:${i*0.08}s">
+      <div class="hl-icon">${h.icon}</div>
+      <div>
+        <div class="hl-label">${h.label}</div>
+        <div class="hl-sub">${h.sub}</div>
+      </div>
+    </div>
+  `).join('');
+
+  document.getElementById('global-list').innerHTML = GLOBAL.map((g,i) => `
+    <div class="global-row anim-item" style="transition-delay:${(i+6)*0.08}s">
+      <span class="global-flag">${g.flag}</span>
+      <div style="flex:1">
+        <span class="global-city">${g.city}</span>
+        <span class="global-event">${g.event}</span>
+      </div>
+      <div class="global-dot" style="background:${g.color}"></div>
+    </div>
+  `).join('');
+}
+
+function renderWorks() {
+  const el = document.getElementById('sec-works');
+  const titleHtml = `<div class="sec-title"><div class="sub">Portfolio</div><h2>작품 목록</h2></div>`;
+  let idx = 0;
+  const catsHtml = WORKS.map(cat => {
+    const color = catColors[cat.cat];
+    const header = `
+      <div class="works-cat-header">
+        <div class="works-cat-dot" style="background:${color}"></div>
+        <div class="works-cat-name">${cat.cat}</div>
+        <span class="works-cat-count">(${cat.items.length})</span>
+      </div>`;
+    const items = cat.items.map(w => {
+      const key = `${cat.cat}-${w.title}`;
+      const isExp = expandedWork === key;
+      const d = idx * 0.05;
+      idx++;
+      return `
+        <div class="card ${w.featured?'featured':''} anim-item" data-work-key="${key}" style="transition-delay:${d}s">
+          ${w.featured?'<div class="featured-badge">FEATURED</div>':''}
+          <div class="work-meta">
+            <span class="work-year" style="color:${color}">${w.year}</span>
+            <span class="work-name">〈${w.title}〉</span>
+            <span class="tag" style="color:${color};border:1px solid ${color}30">${w.role}</span>
+            ${w.dur?`<span class="work-dur">${w.dur}</span>`:''}
+          </div>
+          <div class="work-venue">${w.venue}</div>
+          <div class="work-detail ${isExp?'show':''}" ${isExp&&w.desc?`style="border-top:1px solid ${color}20"`:''}>
+            ${w.desc?`<p>${w.desc}</p>`:''}
+          </div>
+        </div>`;
+    }).join('');
+    return `<div class="works-cat">${header}<div class="works-list">${items}</div></div>`;
+  }).join('');
+  el.innerHTML = titleHtml + catsHtml;
+}
+
+function renderChronology() {
+  const wrap = document.getElementById('tl-wrap');
+  const existing = wrap.querySelector('.tl-line');
+  wrap.innerHTML = '';
+  wrap.appendChild(existing || (() => { const d = document.createElement('div'); d.className='tl-line'; return d; })());
+  wrap.innerHTML += TIMELINE.map((t,i) => `
+    <div class="tl-item anim-item" style="transition-delay:${i*0.06}s">
+      <div class="tl-dot"></div>
+      <div>
+        <div class="tl-year">${t.year}</div>
+        <div class="tl-text">${t.text}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderPress() {
+  document.getElementById('press-list').innerHTML = MEDIA.map((m,i) => `
+    <div class="media-row anim-item" style="transition-delay:${i*0.06}s">
+      <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap">
+        <span class="media-year">${m.year}</span>
+        <span class="media-title">${m.title}</span>
+      </div>
+      <div class="media-src">${m.src}</div>
+    </div>
+  `).join('');
+}
+
+// ─── INIT ───
+function switchSection(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  const sec = document.getElementById('sec-' + name);
+  sec.classList.add('active');
+  document.querySelector(`[data-section="${name}"]`).classList.add('active');
+
+  expandedWork = null;
+  if (name === 'works') renderWorks();
+
+  // Trigger animations
+  setTimeout(() => animateItems(sec), 50);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderIntro();
+  renderHighlights();
+  renderWorks();
+  renderChronology();
+  renderPress();
+
+  // Hero animation
+  setTimeout(() => document.getElementById('hero').classList.add('visible'), 200);
+
+  // Initial section animation
+  setTimeout(() => animateItems(document.getElementById('sec-intro')), 400);
+
+  // Nav clicks
+  document.getElementById('nav').addEventListener('click', e => {
+    const btn = e.target.closest('.nav-btn');
+    if (btn) switchSection(btn.dataset.section);
+  });
+
+  // Work card clicks
+  document.addEventListener('click', e => {
+    const card = e.target.closest('[data-work-key]');
+    if (card) {
+      const key = card.dataset.workKey;
+      expandedWork = expandedWork === key ? null : key;
+      renderWorks();
+      animateItems(document.getElementById('sec-works'), 30);
+    }
+  });
+});
+</script>
+</body>
+</html>
